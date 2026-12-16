@@ -1,0 +1,58 @@
+<Publish>
+	<ModId Value="172369" />
+	<DisplayName Value="Fast Zoning" />
+	<ShortDescription Value="Fast zoning and building controls, district limits, plus XP and ratings for free-entry parks." />
+	<LongDescription>
+# Fast Zoning
+
+Inspired by [Super Fast Building And Leveling](https://mods.paradoxplaza.com/mods/77321/Windows), Fast Zoning builds on the idea of speeding up construction and building progression with a wider set of practical city-building controls. Open its dedicated panel from the city toolbar and adjust zoning as you play, without going back to the game's options menu. I intend to keep the mod updated for current Cities: Skylines II versions.
+
+This update adds support for free-entry parks: new visitor reviews grant park experience (XP), and the Park Rating tab is available for free-entry parks. Since these parks do not charge admission, the irrelevant Value for Money row is hidden from their rating breakdown.
+
+## Features
+- **Fast construction:** choose a construction speed from x1 to x10. At x10, a zoned building is completed on the next construction update after the game places it. Normal demand and placement rules still apply.
+- **Building levels:** accelerate building level increases and set the speed. District level limits continue to apply.
+- **Specialized industry objects:** accelerate the appearance of props in specialized industrial areas.
+- **Zone demand:** keep the game's automatic demand or set a manual percentage independently for low-, medium- and high-density residential, commercial, industrial and office zones.
+- **District level limits:** set the maximum building level from 1 to 5 for each zone type in each district. Set a limit to 0 to disable it.
+- **Downgrade existing buildings:** optionally lower existing buildings that exceed their district limit. Historical buildings are protected. A suitable lower-level building must match the zoning type and lot footprint; if none exists, the building stays as it is.
+- **Free park experience:** free-entry parks earn experience from new visitor reviews.
+- **Free park ratings:** open the Park Rating tab for free-entry parks. The Value for Money row is hidden for these parks because they do not charge admission.
+- **Saved with the city:** district rules are stored in the save.
+- **Localized interface:** includes 48 locales, with right-to-left layouts for Arabic and Persian.
+- **Automatic panel behavior:** the mod panel closes when another game panel or info view opens.
+
+## Compatibility
+- Cities: Skylines II 1.7.x (Windows)
+- No additional mod dependencies.
+- Disable **Super Fast Building And Leveling** while using this mod, because both modify the same game systems.
+
+## Credits and license
+Fast Zoning was inspired by **Super Fast Building And Leveling**. Its code is adapted from [TitanGod_'s project](https://github.com/RealTitanGod/SuperFastBuildingAndLeveling), based on revision `2f55b70`, and licensed under Apache 2.0. The license is included with this mod. Harmony is included under its own license.
+	</LongDescription>
+	<Thumbnail Value="C:\Dev\FastZoningLocal\Properties\Thumbnail.jpg" />
+	<Screenshot Value="C:\Dev\FastZoningLocal\Properties\1.png" />
+	<Tag Value="Code Mod" />
+	<ForumLink Value="" />
+	<ModVersion Value="2.4.31" />
+	<GameVersion Value="1.7.*" />
+	<ChangeLog>
+## 2.4.31
+- Adds the Park Rating tab for free-entry parks.
+- Hides the irrelevant Value for Money row from free-entry park rating breakdowns.
+- Improves free-park experience tracking and attribution from visitor reviews.
+
+## 2.4.30
+- Fixes free-park experience attribution to the game's four tracked park types and updates the daily experience breakdown.
+
+## 2.4.29
+- Fixes experience gains for free-entry parks by checking the active free-entry policy.
+
+## 2.4.28 — Initial release
+- Adds quick construction, building-level and specialized-industry object controls.
+- Adds per-zone automatic or manual demand controls.
+- Adds district-specific maximum building levels and optional downgrading of existing buildings.
+- Adds 48 UI locales, including right-to-left Arabic and Persian layouts.
+	</ChangeLog>
+	<AccessLevel Value="Public" />
+</Publish>

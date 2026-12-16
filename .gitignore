@@ -1,0 +1,16 @@
+# Build and package output
+bin/
+obj/
+Library/
+Temp/
+_archived-install-backups/
+# IDE and local user files
+.vs/
+.idea/
+*.user
+*.suo
+*.cache
+# Local credentials and signing files
+pdx_account.txt
+*.pfx
+*.key
