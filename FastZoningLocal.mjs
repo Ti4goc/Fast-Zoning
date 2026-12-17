@@ -194,7 +194,7 @@ const otherPanels = [
     ["selectedInfo", "selectedEntity", v => v?.index || 0]
 ].map(([groupName, key, read]) => [bindValue(groupName, key), read]);
 
-let hudSelector, panelSelector, topToolbarSelector;
+let hudSelector, panelSelector, topToolbarSelector, cityInfoFieldNewClass;
 function closePanel() { trigger(group, "setPanelOpen", false); }
 function closeOtherPanels() {
     if (!panelSelector) return;
@@ -396,6 +396,8 @@ export default function register(registry) {
     Slider = registry.get(sliderModule, "Slider");
     integerPercent = registry.get(sliderModule, "intTransformer");
     const toolbar = registry.get("game-ui/game/components/toolbar/toolbar.module.scss", "classes");
+    const cityInfoField = registry.get("game-ui/game/components/toolbar/top/city-info-field/city-info-field.module.scss", "classes");
+    cityInfoFieldNewClass = cityInfoField.cityInfoFieldNew.split(" ")[0];
     topToolbarSelector = "." + toolbar.topNew.split(" ")[0];
     hudSelector = [toolbar.topNew, toolbar.bottomWrapper, toolbar.bottomInner]
         .map(names => "." + names.split(" ")[0]).join(",");
@@ -418,7 +420,12 @@ export default function register(registry) {
             const anchor = window.React.useRef(null);
             window.React.useLayoutEffect(() => {
                 const container = anchor.current?.parentElement;
-                if (container) container.classList.toggle("fzl-rtl-demand-container", isRtl(locale));
+                const field = anchor.current?.firstElementChild;
+                if (container) {
+                    container.classList.toggle("fzl-rtl-demand-container", isRtl(locale));
+                    container.classList.toggle("fzl-demand-host-wide",
+                        !!cityInfoFieldNewClass && !!field?.classList.contains(cityInfoFieldNewClass));
+                }
             }, [locale]);
             return h("div", {ref: anchor, className: "fzl-demand-anchor", dir: isRtl(locale) ? "rtl" : "ltr"},
                 h(Original, props), h(ToolbarButton));

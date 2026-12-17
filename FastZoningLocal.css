@@ -1,4 +1,5 @@
-.fzl-demand-anchor { position: relative; }
+.fzl-demand-anchor { position: relative; width: 100%; }
+.fzl-demand-host-wide { min-width: 280rem; flex-shrink: 0; }
 .fzl-demand-button {
     position: absolute; right: 5rem; top: 50%; margin-top: -18rem;
     width: 36rem; height: 36rem; padding: 4rem;
