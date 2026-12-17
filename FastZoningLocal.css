@@ -1,6 +1,6 @@
 .fzl-demand-anchor { position: relative; width: 100%; }
-.fzl-demand-host-wide { margin-right: 53rem; flex-shrink: 0; }
-.fzl-demand-host-wide:not(.fzl-rtl-demand-container) .fzl-demand-button { right: -52rem; }
+.fzl-demand-host-wide { margin-right: 46rem; flex-shrink: 0; }
+.fzl-demand-host-wide:not(.fzl-rtl-demand-container) .fzl-demand-button { right: -45rem; }
 .fzl-demand-button {
     position: absolute; right: 5rem; top: 50%; margin-top: -18rem;
     width: 36rem; height: 36rem; padding: 4rem;
@@ -167,10 +167,10 @@
 /* Arabic and Persian use the game's right-to-left reading direction. */
 .fzl-panel-host[dir="rtl"] { left: auto; right: 6rem; }
 .fzl-demand-anchor[dir="rtl"] .fzl-demand-button { right: auto; left: 5rem; }
-.fzl-demand-host-wide.fzl-rtl-demand-container { margin-right: 0; margin-left: 53rem; }
+.fzl-demand-host-wide.fzl-rtl-demand-container { margin-right: 0; margin-left: 46rem; }
 .fzl-demand-host-wide.fzl-rtl-demand-container .fzl-demand-anchor[dir="rtl"] .fzl-demand-button {
     right: auto;
-    left: -52rem;
+    left: -45rem;
 }
 .fzl-panel-host[dir="rtl"] .fzl-panel-cell { margin-right: 0; margin-left: 7rem; }
 .fzl-rtl-demand-container { justify-content: flex-end; }
