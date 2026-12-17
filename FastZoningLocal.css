@@ -1,5 +1,6 @@
 .fzl-demand-anchor { position: relative; width: 100%; }
-.fzl-demand-host-wide { margin-right: 46rem; flex-shrink: 0; }
+.fzl-demand-host-wide { position: relative; margin-right: 46rem; flex-shrink: 0; }
+.fzl-demand-host-wide .fzl-demand-anchor { position: static; }
 .fzl-demand-host-wide:not(.fzl-rtl-demand-container) .fzl-demand-button { right: -45rem; }
 .fzl-demand-button {
     position: absolute; right: 5rem; top: 50%; margin-top: -18rem;
